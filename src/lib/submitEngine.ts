@@ -8,6 +8,11 @@ export interface ExamSubmission {
   answers: Record<number, string>;
   timestamp: number;
   examDuration: number;
+  candidateName: string;
+  candidatePhone: string;
+  candidateDealer: string;
+  candidatePosition: string;
+  examSeed: string;
 }
 
 export type SubmitStatus =
@@ -21,41 +26,32 @@ export type SubmitStatus =
 export interface SubmitResult {
   status: SubmitStatus;
   submissionId?: string;
+  score?: number;
+  percentage?: number;
+  passed?: boolean;
   error?: string;
   retryCount?: number;
 }
 
 const MAX_RETRIES = 4;
 const JITTER_MIN_MS = 1000;
-const JITTER_MAX_MS = 12000; // 1s + Math.random() * 11000
+const JITTER_MAX_MS = 12000;
 
-/**
- * Submit with jitter delay (traffic shaping)
- * Random delay between 1-12 seconds before actual submission
- */
 export function submitWithJitter(
   submission: ExamSubmission,
   onStatusChange: (status: SubmitStatus, detail?: string) => void
 ): Promise<SubmitResult> {
   return new Promise((resolve) => {
     onStatusChange("jitter-waiting", "Đang mã hóa dữ liệu bài thi...");
-
-    const jitterDelay =
-      Math.random() * (JITTER_MAX_MS - JITTER_MIN_MS) + JITTER_MIN_MS;
-
+    const jitterDelay = Math.random() * (JITTER_MAX_MS - JITTER_MIN_MS) + JITTER_MIN_MS;
     setTimeout(async () => {
       onStatusChange("submitting", "Đang gửi bài thi...");
-
       const result = await submitWithRetry(submission, onStatusChange);
       resolve(result);
     }, jitterDelay);
   });
 }
 
-/**
- * Silent Auto-Retry with exponential backoff
- * Retries up to 4 times: 1s → 2s → 4s → 8s
- */
 async function submitWithRetry(
   submission: ExamSubmission,
   onStatusChange: (status: SubmitStatus, detail?: string) => void
@@ -74,47 +70,32 @@ async function submitWithRetry(
         return {
           status: "success",
           submissionId: data.submissionId,
+          score: data.score,
+          percentage: data.percentage,
+          passed: data.passed,
         };
       }
 
-      // Retry on server errors (500, 502, 504)
       if ([500, 502, 504].includes(response.status)) {
         if (attempt < MAX_RETRIES) {
-          const backoffMs = Math.pow(2, attempt) * 1000; // 1s, 2s, 4s, 8s
-          onStatusChange(
-            "retrying",
-            `Đang thử lại... (${attempt + 1}/${MAX_RETRIES})`
-          );
+          const backoffMs = Math.pow(2, attempt) * 1000;
+          onStatusChange("retrying", `Đang thử lại... (${attempt + 1}/${MAX_RETRIES})`);
           await sleep(backoffMs);
           continue;
         }
       }
 
-      // Non-retryable error
       onStatusChange("plan-z");
-      return {
-        status: "plan-z",
-        error: `HTTP ${response.status}`,
-        retryCount: attempt,
-      };
+      return { status: "plan-z", error: `HTTP ${response.status}`, retryCount: attempt };
     } catch (err) {
-      // Network error — retry
       if (attempt < MAX_RETRIES) {
         const backoffMs = Math.pow(2, attempt) * 1000;
-        onStatusChange(
-          "retrying",
-          `Lỗi mạng, đang thử lại... (${attempt + 1}/${MAX_RETRIES})`
-        );
+        onStatusChange("retrying", `Lỗi mạng, đang thử lại... (${attempt + 1}/${MAX_RETRIES})`);
         await sleep(backoffMs);
         continue;
       }
-
       onStatusChange("plan-z");
-      return {
-        status: "plan-z",
-        error: err instanceof Error ? err.message : "Unknown error",
-        retryCount: attempt,
-      };
+      return { status: "plan-z", error: err instanceof Error ? err.message : "Unknown error", retryCount: attempt };
     }
   }
 
@@ -122,24 +103,18 @@ async function submitWithRetry(
   return { status: "plan-z", error: "Max retries exceeded", retryCount: MAX_RETRIES };
 }
 
-/**
- * Plan Z: Copy exam data to clipboard
- */
-export async function copyExamDataToClipboard(
-  submission: ExamSubmission
-): Promise<boolean> {
+export async function copyExamDataToClipboard(submission: ExamSubmission): Promise<boolean> {
   const answersString = Object.entries(submission.answers)
     .sort(([a], [b]) => Number(a) - Number(b))
     .map(([qId, ans]) => `${qId}:${ans}`)
     .join(",");
 
-  const clipboardText = `[${submission.userId}]-[${answersString}]-[${submission.timestamp}]`;
+  const clipboardText = `[${submission.candidateName}]-[${submission.candidatePhone}]-[${submission.userId}]-[${answersString}]-[${submission.examSeed}]-[${submission.timestamp}]`;
 
   try {
     await navigator.clipboard.writeText(clipboardText);
     return true;
   } catch {
-    // Fallback for older browsers
     const textarea = document.createElement("textarea");
     textarea.value = clipboardText;
     textarea.style.position = "fixed";

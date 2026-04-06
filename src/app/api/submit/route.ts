@@ -1,12 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
+import { supabaseAdmin } from "@/lib/supabase";
+import { generateExam, scoreExam, PASS_SCORE } from "@/lib/examGenerator";
 
-// Disable body size limit for this route
 export const runtime = "nodejs";
 
 /**
  * POST /api/submit
- * Mock exam submission endpoint
- * Simulates 50ms DB insertion delay (optimized for spike)
+ * Exam submission — regenerates the exam from seed, scores server-side, stores in Supabase
  */
 export async function POST(request: NextRequest) {
   try {
@@ -20,26 +20,61 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    // Validate required fields
-    if (!body.userId || !body.answers || !body.timestamp) {
+    if (!body.userId || !body.answers || !body.timestamp || !body.examSeed) {
       return NextResponse.json(
         { success: false, error: "Missing required fields" },
         { status: 400 }
       );
     }
 
-    // Simulate database insertion delay (50ms - optimized)
-    await new Promise((resolve) => setTimeout(resolve, 50));
+    // Regenerate the exact same exam from seed (server-side verification)
+    const exam = generateExam(body.examSeed);
+    const result = scoreExam(exam, body.answers);
 
-    // Generate a mock submission ID
-    const submissionId = `SUB-${Date.now()}-${Math.random()
-      .toString(36)
-      .substring(2, 8)
-      .toUpperCase()}`;
+    // Get client info for audit
+    const ip = request.headers.get("x-forwarded-for") ||
+      request.headers.get("x-real-ip") || "unknown";
+    const userAgent = request.headers.get("user-agent") || "unknown";
+
+    // Insert into Supabase
+    const { data, error } = await supabaseAdmin
+      .from("exam_submissions")
+      .insert({
+        user_id: body.userId,
+        candidate_name: body.candidateName || "",
+        candidate_phone: body.candidatePhone || "",
+        candidate_dealer: body.candidateDealer || "",
+        candidate_position: body.candidatePosition || "",
+        answers: {
+          submitted: body.answers,
+          seed: body.examSeed,
+          details: result.details,
+        },
+        score: result.score,
+        total_questions: result.total,
+        exam_duration: body.examDuration || 0,
+        ip_address: ip,
+        user_agent: userAgent,
+      })
+      .select("id")
+      .single();
+
+    if (error) {
+      console.error("[SUPABASE INSERT ERROR]", error);
+      return NextResponse.json(
+        { success: false, error: "Database error" },
+        { status: 500 }
+      );
+    }
 
     return NextResponse.json({
       success: true,
-      submissionId,
+      submissionId: data.id,
+      score: result.score,
+      totalQuestions: result.total,
+      percentage: result.percentage,
+      passed: result.passed,
+      passThreshold: PASS_SCORE,
       receivedAt: new Date().toISOString(),
     });
   } catch (error) {

@@ -1,0 +1,2414 @@
+{
+  "brand_knowledge": [
+    {
+      "id": 1,
+      "section": "brand_knowledge",
+      "question": "Tập đoàn Hyundai chính thức thành lập và bắt đầu sản xuất xe thương mại vào năm nào?",
+      "options": [
+        "A. 1967",
+        "B. 1987",
+        "C. 1995",
+        "D. 2017"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 2,
+      "section": "brand_knowledge",
+      "question": "Dòng xe tải nào đã đánh dấu bước phát triển của Hyundai Truck & Bus trong giai đoạn đầu tiên?",
+      "options": [
+        "A. HD1000",
+        "B. Xcient",
+        "C. Mighty (H250)",
+        "D. New Porter 150"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 3,
+      "section": "brand_knowledge",
+      "question": "Nhà máy Jeonju của Hyundai được thành lập vào năm nào?",
+      "options": [
+        "A. 1987",
+        "B. 1995",
+        "C. 2012",
+        "D. 2014"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 4,
+      "section": "brand_knowledge",
+      "question": "Dấu mốc Hyundai Truck & Bus ký hợp đồng thầu nhà máy tại Thổ Nhĩ Kỳ diễn ra vào năm nào?",
+      "options": [
+        "A. 1995",
+        "B. 2012",
+        "C. 2014",
+        "D. 2017"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 5,
+      "section": "brand_knowledge",
+      "question": "Nhà máy Hyundai tại Tứ Xuyên (Trung Quốc) được khánh thành vào thời gian nào?",
+      "options": [
+        "A. 2001",
+        "B. 2012",
+        "C. 2014",
+        "D. 2015"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 6,
+      "section": "brand_knowledge",
+      "question": "Dòng xe Hyundai H350 và Mighty (EX 5/6/7/8/9) ra mắt toàn cầu vào năm nào?",
+      "options": [
+        "A. 2012",
+        "B. 2014",
+        "C. 2015",
+        "D. 2018"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 7,
+      "section": "brand_knowledge",
+      "question": "Thế hệ đầu tiên của dòng xe tải nặng Xcient ra mắt vào năm nào?",
+      "options": [
+        "A. 1995",
+        "B. 1997",
+        "C. 2004",
+        "D. 2013"
+      ],
+      "answer": "B,"
+    },
+    {
+      "id": 8,
+      "section": "brand_knowledge",
+      "question": "Trung tâm kỹ thuật nghiên cứu và phát triển của Hyundai tại Mỹ được đặt ở đâu?",
+      "options": [
+        "A. New York",
+        "B. Washington D.C",
+        "C. Los Angeles",
+        "D. Ann Arbor, Michigan"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 9,
+      "section": "brand_knowledge",
+      "question": "Khẩu hiệu (Slogan) toàn cầu của Hyundai Truck & Bus là gì?",
+      "options": [
+        "A. New Power, New Life",
+        "B. Partner in Every Way",
+        "C. Drive your way",
+        "D. New Journey, New Challenge"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 10,
+      "section": "brand_knowledge",
+      "question": "Ý nghĩa thông điệp của Slogan \"Partner in Every Way\" là gì?",
+      "options": [
+        "A. Dẫn đầu công nghệ toàn cầu",
+        "B. Đột phá mọi giới hạn",
+        "C. Đối tác trên mọi phương diện",
+        "D. Vươn xa ra biển lớn"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 11,
+      "section": "brand_knowledge",
+      "question": "Tuyên ngôn thương hiệu của Hyundai Truck & Bus hướng đến điều gì?",
+      "options": [
+        "A. Dẫn đầu doanh số xe tải toàn châu Á",
+        "B. Cạnh tranh giá bán rẻ nhất thị trường",
+        "C. Tồn tại để nâng cao cuộc sống, tạo ra trải nghiệm thú vị nhất",
+        "D. Chỉ tập trung vào công nghệ xe điện"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 12,
+      "section": "brand_knowledge",
+      "question": "Ba giá trị cốt lõi trong bộ nhận diện thương hiệu Hyundai Truck & Bus là gì?",
+      "options": [
+        "A. Sang trọng, Tiết kiệm, Bền bỉ",
+        "B. Đơn giản, Sáng tạo, Chăm sóc",
+        "C. Sáng tạo, Tốc độ, Hiệu quả",
+        "D. Tận tâm, Trung thực, Kỷ luật"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 13,
+      "section": "brand_knowledge",
+      "question": "\"Đơn giản hóa những gì phức tạp, tập trung vào điều cần thiết nhất\" thuộc giá trị cốt lõi nào?",
+      "options": [
+        "A. Sự đơn giản",
+        "B. Tính sáng tạo",
+        "C. Sự chăm sóc",
+        "D. Tính minh bạch"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 14,
+      "section": "brand_knowledge",
+      "question": "\"Mang lại lợi ích thực tế và giải quyết nhu cầu khách hàng một cách thông minh\" thuộc giá trị nào?",
+      "options": [
+        "A. Tính sáng tạo",
+        "B. Sự chăm sóc",
+        "C. Sự đơn giản",
+        "D. Tinh thần đối tác"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 15,
+      "section": "brand_knowledge",
+      "question": "\"Tạo ra môi trường an toàn hơn, độ tin cậy cao và thân thiện hơn cho người lái\" là biểu hiện của giá trị nào?",
+      "options": [
+        "A. Tính sáng tạo",
+        "B. Sự chăm sóc",
+        "C. Sự đơn giản",
+        "D. Khả năng cạnh tranh"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 16,
+      "section": "brand_knowledge",
+      "question": "Có bao nhiêu trụ cột chính trong chiến lược kinh doanh của Hyundai Truck & Bus?",
+      "options": [
+        "A. 2",
+        "B. 3",
+        "C. 4",
+        "D. 5"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 17,
+      "section": "brand_knowledge",
+      "question": "\"Nghiên cứu phát triển sản phẩm mới và công nghệ mới\" thuộc trụ cột chiến lược nào?",
+      "options": [
+        "A. Tăng cường khả năng cạnh tranh sản phẩm",
+        "B. Mở rộng thị trường kinh doanh",
+        "C. Tăng cường năng lực bán hàng",
+        "D. Hỗ trợ khách hàng toàn diện"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 18,
+      "section": "brand_knowledge",
+      "question": "\"Đào tạo nhân sự về kỹ năng bán hàng và thiết lập kênh truyền thông\" thuộc trụ cột nào?",
+      "options": [
+        "A. Tăng cường năng lực bán hàng",
+        "B. Tăng cường khả năng cạnh tranh sản phẩm",
+        "C. Mở rộng thị trường kinh doanh",
+        "D. Cải tiến dịch vụ sau bán hàng"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 19,
+      "section": "brand_knowledge",
+      "question": "Liên doanh Hyundai Thành Công Thương Mại (HTCV) chính thức được thành lập vào thời gian nào?",
+      "options": [
+        "A. 01/2015",
+        "B. 09/2017",
+        "C. 05/2018",
+        "D. 12/2020"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 20,
+      "section": "brand_knowledge",
+      "question": "Tầm nhìn chiến lược của HTCV tại thị trường Việt Nam là gì?",
+      "options": [
+        "A. Trở thành nhà phân phối độc quyền xe con",
+        "B. Một Hyundai mới tại Việt Nam, Một Hyundai toàn châu Á",
+        "C. Dẫn đầu về công nghệ xe thân thiện môi trường",
+        "D. Đối tác số 1 của các doanh nghiệp vận tải"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 21,
+      "section": "brand_knowledge",
+      "question": "Sứ mệnh cốt lõi của HTCV là hướng tới vị trí số mấy trong lĩnh vực sản xuất - phân phối xe thương mại tại VN?",
+      "options": [
+        "A. Số 1",
+        "B. Số 2",
+        "C. Số 3",
+        "D. Nằm trong Top 5"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 22,
+      "section": "brand_knowledge",
+      "question": "Tổ hợp nhà máy sản xuất xe thương mại của HTCV được đặt tại tỉnh/thành nào?",
+      "options": [
+        "A. Hà Nội",
+        "B. TP. Hồ Chí Minh",
+        "C. Đồng Nai",
+        "D. Ninh Bình"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 23,
+      "section": "brand_knowledge",
+      "question": "Văn phòng làm việc khu vực miền Bắc của HTCV tọa lạc tại đâu?",
+      "options": [
+        "A. Tòa nhà Keangnam, Từ Liêm",
+        "B. Thành Công Tower, Cầu Giấy",
+        "C. Vincom Center, Ba Đình",
+        "D. Lotte Center, Đống Đa"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 24,
+      "section": "brand_knowledge",
+      "question": "Văn phòng làm việc khu vực miền Nam của HTCV tọa lạc tại đâu?",
+      "options": [
+        "A. Bitexco Tower, Quận 1",
+        "B. Vincom Center, Quận 1",
+        "C. Landmark 81, Quận 1",
+        "D. Pearl Plaza, Bình Thạnh"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 25,
+      "section": "brand_knowledge",
+      "question": "Trước năm 2017, nhược điểm lớn nhất của thị trường xe thương mại Hyundai tại Việt Nam là gì?",
+      "options": [
+        "A. Giá xe quá cao so với thu nhập",
+        "B. Thiết kế xe không phù hợp địa hình",
+        "C. Thiếu sự đồng bộ, chất lượng và dịch vụ không đồng nhất",
+        "D. Không có phụ tùng thay thế"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 26,
+      "section": "brand_knowledge",
+      "question": "Đơn vị nào sau đây KHÔNG lắp ráp xe khách Hyundai giai đoạn trước 2017?",
+      "options": [
+        "A. Đô Thành",
+        "B. Thaco",
+        "C. Samco",
+        "D. Hino Motors"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 27,
+      "section": "brand_knowledge",
+      "question": "Sau năm 2017, sự xuất hiện của HTCV đã giải quyết triệt để vấn đề gì cho thương hiệu?",
+      "options": [
+        "A. Thống nhất cung cấp sản phẩm, chất lượng đồng bộ tiêu chuẩn toàn cầu",
+        "B. Giảm giá xe xuống mức thấp nhất thị trường",
+        "C. Loại bỏ hoàn toàn các dòng xe tải nhẹ",
+        "D. Chuyển hoàn toàn sang nhập khẩu nguyên chiếc"
+      ],
+      "answer": "A,"
+    },
+    {
+      "id": 28,
+      "section": "brand_knowledge",
+      "question": "Hệ thống Đại lý phân phối xe thương mại của HTCV trên toàn quốc được xây dựng theo quy chuẩn nào?",
+      "options": [
+        "A. 1S",
+        "B. 2S",
+        "C. 3S",
+        "D. 4S"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 29,
+      "section": "brand_knowledge",
+      "question": "Địa chỉ Website chính thức của Hyundai Thành Công Thương Mại là gì?",
+      "options": [
+        "A. hyundai-thanhcong.com",
+        "B. hyundai.thanhcong.vn",
+        "C. htcv.com.vn",
+        "D. hyundaitruckandbus.vn"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 30,
+      "section": "brand_knowledge",
+      "question": "Tên kênh Youtube truyền thông chính thức của hãng là gì?",
+      "options": [
+        "A. Hyundai Truck & Bus Vietnam",
+        "B. Xe Thương Mại Hyundai",
+        "C. Hyundai Thành Công Thương Mại",
+        "D. HTCV Official"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 31,
+      "section": "brand_knowledge",
+      "question": "Khách hàng tại TP.HCM có thể mua xe tại đại lý 3S nào sau đây?",
+      "options": [
+        "A. Hyundai Việt Nhân",
+        "B. Hyundai Tây Nam",
+        "C. Hyundai Phú Lâm",
+        "D. Hyundai Vĩnh Thịnh"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 32,
+      "section": "brand_knowledge",
+      "question": "Đại lý Hyundai Nguyên Gia Phát nằm ở tỉnh nào?",
+      "options": [
+        "A. Bình Dương",
+        "B. Đồng Nai",
+        "C. Bình Phước",
+        "D. Long An"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 33,
+      "section": "brand_knowledge",
+      "question": "Tại Đồng Nai, HTCV hiện có các đại lý 3S chính thức nào?",
+      "options": [
+        "A. Hyundai Miền Nam và Phú Lâm",
+        "B. Hyundai Việt Nhân và Việt Nhật Anh",
+        "C. Hyundai Tây Nam và Trường Chinh",
+        "D. Hyundai Vĩnh Thịnh và Nguyên Gia Phát"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 34,
+      "section": "brand_knowledge",
+      "question": "Khách hàng ở khu vực Kiên Giang có thể liên hệ đại lý 3S nào của HTCV?",
+      "options": [
+        "A. Hyundai Trường Chinh",
+        "B. Hyundai Tây Nam",
+        "C. Hyundai Phú Lâm",
+        "D. Hyundai Việt Nhân"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 35,
+      "section": "brand_knowledge",
+      "question": "Đại lý Hyundai Vĩnh Thịnh phụ trách bán hàng tại tỉnh nào?",
+      "options": [
+        "A. Bình Thuận",
+        "B. Cà Mau",
+        "C. Bình Phước",
+        "D. Tây Ninh"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 36,
+      "section": "brand_knowledge",
+      "question": "Về mặt thương hiệu, dòng xe Universe của HTCV có lợi thế gì tuyệt đối khi so sánh với xe Tracomeco?",
+      "options": [
+        "A. Giá luôn luôn rẻ hơn 20%",
+        "B. Là sản phẩm chính hãng, linh kiện nhập khẩu đồng bộ toàn cầu",
+        "C. Có nhiều chỗ ngồi hơn",
+        "D. Sử dụng động cơ điện"
+      ],
+      "answer": "B,"
+    },
+    {
+      "id": 37,
+      "section": "brand_knowledge",
+      "question": "Luận điểm nào sau đây dùng để phân tích hạn chế của xe buýt Tracomeco khi tư vấn khách hàng?",
+      "options": [
+        "A. Không có hệ thống điều hòa",
+        "B. Không được bảo hành tại Việt Nam",
+        "C. Không đồng bộ, sử dụng nhiều chi tiết và linh kiện Trung Quốc, Việt Nam",
+        "D. Mức tiêu hao nhiên liệu cao gấp đôi"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 38,
+      "section": "brand_knowledge",
+      "question": "\"Mở rộng bán hàng với các sản phẩm hiện có tại đại lý, nhắm tới các thị trường tiềm năng\" là hành động thuộc chiến lược nào?",
+      "options": [
+        "A. Tăng cường khả năng cạnh tranh",
+        "B. Mở rộng thị trường kinh doanh",
+        "C. Tăng cường năng lực bán hàng",
+        "D. Truyền thông thương hiệu"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 39,
+      "section": "brand_knowledge",
+      "question": "Mẫu xe buýt \"Zero Emission\" (Phát thải bằng 0) ra mắt năm 2018 của Hyundai có tên là gì?",
+      "options": [
+        "A. County",
+        "B. Universe",
+        "C. Super Aero City",
+        "D. Elec City"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 40,
+      "section": "brand_knowledge",
+      "question": "Thông điệp truyền cảm hứng được HTCV sử dụng khi bắt đầu thành lập liên doanh là gì?",
+      "options": [
+        "A. Hành trình mới, thách thức mới",
+        "B. Tiên phong dẫn lối thành công",
+        "C. Chất lượng tạo niềm tin",
+        "D. Vững bước vươn xa"
+      ],
+      "answer": "A"
+    }
+  ],
+  "product_knowledge": [
+    {
+      "id": 41,
+      "section": "product_knowledge",
+      "question": "Dòng xe minibus của HTCV (Hyundai Solati) có bao nhiêu chỗ ngồi?",
+      "options": [
+        "A. 16 chỗ",
+        "B.29 chỗ",
+        "C. 35 chỗ",
+        "D. 47 chỗ"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 42,
+      "section": "product_knowledge",
+      "question": "Dòng xe khách cỡ trung Hyundai County có bao nhiêu chỗ ngồi?",
+      "options": [
+        "A. 16 chỗ",
+        "B.29 chỗ",
+        "C. 35 chỗ",
+        "D. 47 chỗ"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 43,
+      "section": "product_knowledge",
+      "question": "Dòng xe khách Hyundai Universe có bao nhiêu chỗ ngồi?",
+      "options": [
+        "A. 29 chỗ",
+        "B.35 chỗ",
+        "C. 45 chỗ",
+        "D. 47 chỗ"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 44,
+      "section": "product_knowledge",
+      "question": "Hyundai Solati sử dụng loại động cơ nào?",
+      "options": [
+        "A. D4GA",
+        "B.D4CB",
+        "C. D4CC",
+        "D. D4DB"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 45,
+      "section": "product_knowledge",
+      "question": "Dung tích xi-lanh và công suất cực đại của động cơ trên xe Hyundai Solati là bao nhiêu?",
+      "options": [
+        "A. 2,497cc - 170Ps",
+        "B.3,933cc - 140Ps",
+        "C. 2,296cc - 171Ps",
+        "D. 2,497cc - 150Ps"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 46,
+      "section": "product_knowledge",
+      "question": "Hyundai Solati có những phiên bản nào đang được phân phối?",
+      "options": [
+        "A. D, D L, S, L",
+        "B.Base, Premium, Luxury",
+        "C. Tiêu chuẩn, Cao cấp",
+        "D. S1, S2, GTL"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 47,
+      "section": "product_knowledge",
+      "question": "Phiên bản Hyundai Solati nào sử dụng vành (La-zăng) sắt thay vì hợp kim nhôm?",
+      "options": [
+        "A. Solati D",
+        "B.Solati D L",
+        "C. Solati S",
+        "D. Solati L"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 48,
+      "section": "product_knowledge",
+      "question": "Phiên bản Solati nào ĐƯỢC trang bị sẵn bậc lên xuống điện và giá hành lý trong xe?",
+      "options": [
+        "A. Solati D và Solati D L",
+        "B.Solati S và Solati L",
+        "C. Chỉ Solati L",
+        "D. Tất cả các phiên bản"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 49,
+      "section": "product_knowledge",
+      "question": "Điểm khác biệt về kính cuối 2 sườn xe của Solati S và L so với bản D và D L là gì?",
+      "options": [
+        "A. Kính màu tối",
+        "B.Kính cố định",
+        "C. Kính có thể mở được",
+        "D. Không có kính"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 50,
+      "section": "product_knowledge",
+      "question": "Đối thủ cạnh tranh trực tiếp của Hyundai Solati trong phân khúc minibus là dòng xe nào?",
+      "options": [
+        "A. Toyota Transit",
+        "B.Ford Transit",
+        "C. Thaco Mobihome",
+        "D. Samco Felix"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 51,
+      "section": "product_knowledge",
+      "question": "Khoảng sáng gầm xe của Hyundai Solati cao bao nhiêu, giúp hạn chế chạm gầm khi đi đường xấu tốt hơn đối thủ?",
+      "options": [
+        "A. 150 mm",
+        "B.165 mm",
+        "C. 185 mm",
+        "D. 200 mm"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 52,
+      "section": "product_knowledge",
+      "question": "Lực đạp ly hợp (côn) của Hyundai Solati khoảng bao nhiêu, giúp người lái đỡ vất vả hơn so với Ford Transit (~14 kg.f)?",
+      "options": [
+        "A. 8~9 kg.f",
+        "B.10~11 kg.f",
+        "C. 14 kg.f",
+        "D. 16 kg.f"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 53,
+      "section": "product_knowledge",
+      "question": "Khối lượng toàn bộ (Tổng tải) của xe khách Hyundai County là bao nhiêu?",
+      "options": [
+        "A. 4,700 kg",
+        "B.6,900 kg",
+        "C. 7,500 kg",
+        "D. 8,000 kg"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 54,
+      "section": "product_knowledge",
+      "question": "Trong phân khúc xe tải nhẹ 1.5 tấn, HTCV đang phân phối dòng sản phẩm nào?",
+      "options": [
+        "A. New Mighty N250",
+        "B.New Porter 150",
+        "C. New Mighty 75S",
+        "D. Mighty EX8"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 55,
+      "section": "product_knowledge",
+      "question": "Các dòng xe New Mighty N250 và N250SL thuộc dải tải trọng nào?",
+      "options": [
+        "A. 1.5 tấn",
+        "B.2.5 - 3.5 tấn",
+        "C. 3.5 - 5 tấn",
+        "D. 5 - 7 tấn"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 56,
+      "section": "product_knowledge",
+      "question": "Dòng xe tải HD320 của HTCV thuộc phân khúc tải trọng nào?",
+      "options": [
+        "A. 5 - 7 tấn",
+        "B.10 - 15 tấn",
+        "C. Trên 20 tấn",
+        "D. Dưới 20 tấn"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 57,
+      "section": "product_knowledge",
+      "question": "Công thức bánh xe 10 x 4 trên xe tải nặng có ý nghĩa kỹ thuật là gì?",
+      "options": [
+        "A. Xe có 10 trục, 4 trục chủ động",
+        "B.Xe có 5 trục, trong đó 2 trục sau là trục chủ động",
+        "C. Xe có 4 trục, 2 trục chủ động",
+        "D. Xe có 10 bánh, 4 bánh chủ động"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 58,
+      "section": "product_knowledge",
+      "question": "Công thức bánh xe 8 x 4 mang ý nghĩa gì?",
+      "options": [
+        "A. Xe có 4 trục, 2 trục sau là trục chủ động",
+        "B.Xe có 8 trục, 4 trục chủ động",
+        "C. Xe có 3 trục, 2 trục chủ động",
+        "D. Xe có 4 trục, 1 trục sau là trục chủ động"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 59,
+      "section": "product_knowledge",
+      "question": "Công thức bánh xe 6 x 2 mang ý nghĩa gì?",
+      "options": [
+        "A. Xe có 3 trục, 2 trục sau là trục chủ động",
+        "B.Xe có 6 trục, 2 trục chủ động",
+        "C. Xe có 3 trục, 1 trục sau là trục chủ động",
+        "D. Xe có 2 trục, 1 trục chủ động"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 60,
+      "section": "product_knowledge",
+      "question": "Chữ \"R\" trong ký hiệu công thức bánh xe (VD: 6 x 4 R) biểu thị điều kiện gì?",
+      "options": [
+        "A. Xe tải hạng nặng (Rigid)",
+        "B.Trục chủ động là trục sau",
+        "C. Trục chủ động là trục trước",
+        "D. Tích hợp cầu lết"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 61,
+      "section": "product_knowledge",
+      "question": "Trong bản thông số kỹ thuật xe, ký hiệu \"WB\" là viết tắt của thông số nào?",
+      "options": [
+        "A. Kích thước bao",
+        "B.Khoảng cách trục (Chiều dài cơ sở)",
+        "C. Vệt bánh xe",
+        "D. Khoảng sáng gầm"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 62,
+      "section": "product_knowledge",
+      "question": "Ký hiệu \"OL x OW x OH\" dùng để chỉ thông số nào của xe?",
+      "options": [
+        "A. Thể tích thùng nhiên liệu",
+        "B.Kích thước thùng lọt lòng",
+        "C. Kích thước bao (Dài x Rộng x Cao)",
+        "D. Góc thoát trước/sau"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 63,
+      "section": "product_knowledge",
+      "question": "Thông số \"FOH\" và \"ROH\" mang ý nghĩa gì trong bảng thiết kế?",
+      "options": [
+        "A. Khoảng sáng gầm xe",
+        "B.Vệt bánh trước/sau",
+        "C. Chiều dài đầu / đuôi xe",
+        "D. Trọng lượng bản thân"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 64,
+      "section": "product_knowledge",
+      "question": "\"Khoảng sáng gầm xe\" được viết tắt bằng ký hiệu nào trong bảng thông số?",
+      "options": [
+        "A. MGC",
+        "B.FWT",
+        "C. WB",
+        "D. AA"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 65,
+      "section": "product_knowledge",
+      "question": "Trên lốp xe tải, dòng thông số \"MAX. LOAD SINGLE 3550 KG\" mang ý nghĩa gì?",
+      "options": [
+        "A. Tải trọng toàn bộ của xe là 3550 kg",
+        "B.Tải trọng lốp tối đa (khi dùng lốp đơn) là 3550 kg",
+        "C. Trọng lượng bản thân xe là 3550 kg",
+        "D. Lực kéo tối đa là 3550 kg"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 66,
+      "section": "product_knowledge",
+      "question": "Trong thông số lốp \"AT 850 kPa\", áp suất 850 kPa được đo ở điều kiện nào?",
+      "options": [
+        "A. Khi lốp đang chạy ở tốc độ cao",
+        "B.Khi lốp chịu tải tối đa",
+        "C. Trạng thái của lốp trước khi vận hành (lốp nguội)",
+        "D. Trạng thái sau khi chạy 100km"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 67,
+      "section": "product_knowledge",
+      "question": "Công nghệ xử lý khí thải để đạt chuẩn Euro 5 của HTCV (trên các xe tải/bus) sử dụng công nghệ cốt lõi nào?",
+      "options": [
+        "A. Dùng dung dịch Ure (SCR)",
+        "B.EGR + PMC",
+        "C. Chỉ dùng DPF",
+        "D. DOC + SCR"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 68,
+      "section": "product_knowledge",
+      "question": "Ưu thế lớn nhất của hệ thống xử lý khí thải Hyundai Euro 5 so với các đối thủ (Thaco, Isuzu, Hino...) là gì?",
+      "options": [
+        "A. Giảm chi phí vận hành do không cần sử dụng dung dịch Ure",
+        "B.Tăng công suất động cơ lên 20%",
+        "C. Không cần bảo dưỡng định kỳ",
+        "D. Giảm trọng lượng xe đi 500kg"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 69,
+      "section": "product_knowledge",
+      "question": "Nguyên lý hoạt động của hệ thống EGR (trên xe Hyundai Euro 5) là gì?",
+      "options": [
+        "A. Phun Ure vào ống xả",
+        "B.Lọc bụi than bằng màng xúc tác",
+        "C. Đưa một lượng khí thải quay lại đường nạp để giảm nồng độ O2, hạ nhiệt độ cháy",
+        "D. Tăng áp suất khí nạp để đốt sạch nhiên liệu"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 70,
+      "section": "product_knowledge",
+      "question": "Phương pháp sơn nào được áp dụng nhằm tăng cường độ bền bỉ cho dòng xe khách cỡ lớn Hyundai Universe?",
+      "options": [
+        "A. Sơn tĩnh điện nhúng toàn thân (ED) - 11 bể",
+        "B.Sơn phun tay thủ công",
+        "C. Sơn tĩnh điện bột",
+        "D. Sơn sấy hồng ngoại"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 71,
+      "section": "product_knowledge",
+      "question": "Dòng xe buýt điện hoàn toàn (Zero Emission Bus) của Hyundai có tên là gì?",
+      "options": [
+        "A. Elec City",
+        "B.XCIENT Fuel Cell",
+        "C. Universe EV",
+        "D. County EV"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 72,
+      "section": "product_knowledge",
+      "question": "Xe buýt điện Elec City được trang bị loại pin gì?",
+      "options": [
+        "A. Pin axit-chì",
+        "B.Pin Ni-Cd",
+        "C. Pin Lithium Ion Polymer",
+        "D. Pin nhiên liệu Hydro"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 73,
+      "section": "product_knowledge",
+      "question": "Tổng dung lượng pin của mẫu xe buýt điện Elec City là bao nhiêu?",
+      "options": [
+        "A. 78.4 kWh",
+        "B.120 kWh",
+        "C. 200 kWh",
+        "D. 256 kWh"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 74,
+      "section": "product_knowledge",
+      "question": "Dòng xe tải hạng nặng của Hyundai chạy bằng công nghệ pin nhiên liệu Hydro có tên là gì?",
+      "options": [
+        "A. HD1000 Fuel Cell",
+        "B.XCIENT Fuel Cell",
+        "C. Mighty Hydrogen",
+        "D. Elec City Cargo"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 75,
+      "section": "product_knowledge",
+      "question": "Xe XCIENT Fuel Cell sử dụng bao nhiêu bình chứa Hydro và tổng dung tích là bao nhiêu?",
+      "options": [
+        "A. 3 bình - 450 Lít",
+        "B.4 bình - 600 Lít",
+        "C. 5 bình - 845 Lít",
+        "D. 6 bình - 1000 Lít"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 76,
+      "section": "product_knowledge",
+      "question": "Tầm hoạt động của xe tải hydro XCIENT Fuel Cell là bao nhiêu kilomet khi chạy ở vận tốc trung bình 70 km/h?",
+      "options": [
+        "A. 200 km",
+        "B.290 km",
+        "C. 400 km",
+        "D. 500 km"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 77,
+      "section": "product_knowledge",
+      "question": "Đèn chiếu sáng phía trước của xe Hyundai Solati (từ năm 2022) được trang bị loại công nghệ đèn gì?",
+      "options": [
+        "A. Đèn Halogen thường",
+        "B.Đèn Xenon",
+        "C. Projector Halogen + LED",
+        "D. Full LED"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 78,
+      "section": "product_knowledge",
+      "question": "Thiết bị FDC (Fuel Cell DC-DC Converter) trên xe tải Hydro XCIENT có chức năng gì?",
+      "options": [
+        "A. Chứa khí Hydro",
+        "B.Chuyển đổi điện áp cao hai chiều, tăng giảm dòng điện",
+        "C. Truyền động trục các đăng",
+        "D. Lọc và xử lý khí thải"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 79,
+      "section": "product_knowledge",
+      "question": "Dòng xe tải nặng XCIENT thế hệ đầu tiên ra mắt toàn cầu vào thời gian nào?",
+      "options": [
+        "A. Năm 1995",
+        "B.Năm 1997",
+        "C. Năm 2004",
+        "D. Năm 2013"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 80,
+      "section": "product_knowledge",
+      "question": "Dòng xe tải nặng XCIENT thế hệ thứ 2 (bước cải tiến lớn về thiết kế và công nghệ) ra mắt toàn cầu vào thời gian nào?",
+      "options": [
+        "A. Năm 1997",
+        "B.Năm 2004",
+        "C. Năm 2013",
+        "D. Năm 2015"
+      ],
+      "answer": "B"
+    }
+  ],
+  "sales_process_9mots": [
+    {
+      "id": 81,
+      "section": "sales_process_9mots",
+      "question": "Quy trình bán hàng tiêu chuẩn của Hyundai Xe thương mại (Hyundai CV) bao gồm bao nhiêu bước?",
+      "options": [
+        "A. 6 bước",
+        "B. 7 bước",
+        "C. 8 bước",
+        "D. 9 bước (9MOTs)"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 82,
+      "section": "sales_process_9mots",
+      "question": "Bốn bước đầu tiên trong quy trình bán hàng 9MOTs theo thứ tự là gì?",
+      "options": [
+        "A. Tìm kiếm, Gọi điện, Gặp mặt, Báo giá",
+        "B. Nhận thức, Gặp mặt, Khám phá, Trải nghiệm",
+        "C. Tiếp cận, Khám phá, Trải nghiệm, Đàm phán",
+        "D. Gặp mặt, Giới thiệu xe, Lái thử, Chốt giá"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 83,
+      "section": "sales_process_9mots",
+      "question": "Năm bước cuối cùng trong quy trình bán hàng 9MOTs theo thứ tự là gì?",
+      "options": [
+        "A. Đàm phán, Thăm lại, Quyết định, Mua hàng, Chăm sóc",
+        "B. Báo giá, Chốt sale, Ký HĐ, Giao xe, Chăm sóc",
+        "C. Khám phá, Trải nghiệm, Đàm phán, Giao xe, Bảo dưỡng",
+        "D. Đàm phán, Quyết định, Mua hàng, Thăm lại, Chăm sóc"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 84,
+      "section": "sales_process_9mots",
+      "question": "Trong quy trình bán hàng, vai trò của Tư vấn bán hàng đối với thương hiệu Hyundai CV được khẳng định như thế nào?",
+      "options": [
+        "A. Là công cụ thúc đẩy doanh số",
+        "B. Là yếu tố quan trọng nhất vì đại diện cho thương hiệu",
+        "C. Chỉ đóng vai trò trung gian giao dịch",
+        "D. Là bộ phận hỗ trợ kỹ thuật"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 85,
+      "section": "sales_process_9mots",
+      "question": "Bước 1 \"Nhận thức\" đối với Tư vấn viên bán hàng mang ý nghĩa gì?",
+      "options": [
+        "A. Nhận biết tính năng xe",
+        "B. Nhận ra và tìm kiếm cơ hội bán hàng",
+        "C. Nhận thức về đối thủ cạnh tranh",
+        "D. Nhận thức về giá bán thị trường"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 86,
+      "section": "sales_process_9mots",
+      "question": "Theo tài liệu, việc xác định ĐÚNG đối tượng khách hàng mục tiêu mang lại lợi ích lớn nhất nào cho Đại lý?",
+      "options": [
+        "A. Bán được giá cao nhất",
+        "B. Loại bỏ được đối thủ cạnh tranh",
+        "C. Tiết kiệm nguồn lực, tăng hiệu quả chiến dịch và doanh số",
+        "D. Không cần phải chi tiền cho Marketing"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 87,
+      "section": "sales_process_9mots",
+      "question": "Theo nguyên tắc Telesales tiếp cận khách hàng (Warm call), TVBH KHÔNG NÊN làm gì qua điện thoại?",
+      "options": [
+        "A. Báo giá xe chi tiết",
+        "B. Giới thiệu tên và đại lý",
+        "C. Xác nhận cuộc hẹn",
+        "D. Thăm dò nhu cầu"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 88,
+      "section": "sales_process_9mots",
+      "question": "Trong cuộc gọi Telesales khai thác nhu cầu, tỷ lệ thời lượng giao tiếp tiêu chuẩn là bao nhiêu?",
+      "options": [
+        "A. TVBH nói 50%, KH nói 50%",
+        "B. TVBH nói 80%, KH nói 20%",
+        "C. KH nói 80%, TVBH nói 20%",
+        "D. KH nói 100%"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 89,
+      "section": "sales_process_9mots",
+      "question": "Mục tiêu của cuộc gọi Telesales bước \"Nhận thức\" là gì?",
+      "options": [
+        "A. Chốt hợp đồng ngay lập tức",
+        "B. Phân loại KH và đặt hẹn có cớ gặp mặt (mời đến Showroom)",
+        "C. Ép khách hàng phải nghe hết thông số xe",
+        "D. Xin thông tin tài khoản ngân hàng của KH"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 90,
+      "section": "sales_process_9mots",
+      "question": "Tiêu chuẩn \"Cúi chào\" khách hàng của TVBH Hyundai CV được quy định như thế nào?",
+      "options": [
+        "A. Cúi gập người 90 độ",
+        "B. Cúi người thẳng đầu và cổ (nghiêng 15 hoặc 30 độ), mắt hướng vào khách",
+        "C. Chỉ cần gật đầu nhẹ",
+        "D. Vừa đi vừa cúi chào"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 91,
+      "section": "sales_process_9mots",
+      "question": "Thao tác đưa danh thiếp chuẩn mực cho khách hàng là gì?",
+      "options": [
+        "A. Đưa bằng 1 tay, kẹp giữa ngón trỏ và ngón giữa",
+        "B. Đưa bằng 2 tay, ngón tay không che logo, chiều thông tin hướng về phía khách hàng",
+        "C. Đặt danh thiếp lên bàn cho khách tự lấy",
+        "D. Đưa bằng 1 tay và hướng mặt tiếng Anh lên trên"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 92,
+      "section": "sales_process_9mots",
+      "question": "Tại khu vực trưng bày, TVBH nên mời khách hàng ngồi ở vị trí có đặc điểm gì?",
+      "options": [
+        "A. Ngồi quay lưng lại với cửa ra vào",
+        "B. Ngồi ở khu vực có tivi giải trí",
+        "C. Ngồi ở vị trí có thể quan sát được chiếc xe mà họ đang quan tâm",
+        "D. Ngồi gần phòng Giám đốc"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 93,
+      "section": "sales_process_9mots",
+      "question": "Tiêu chuẩn tư thế giao tiếp của TVBH là gì?",
+      "options": [
+        "A. Khoanh tay trước ngực để thể hiện sự tự tin",
+        "B. Đút tay túi quần cho thoải mái",
+        "C. Vắt tay ra đằng sau lưng",
+        "D. Giữ thẳng lưng, mở rộng vai, mặt hướng về phía trước"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 94,
+      "section": "sales_process_9mots",
+      "question": "Bước \"Khám phá\" trong quy trình 9MOTs mang ý nghĩa gì?",
+      "options": [
+        "A. Khám phá các lỗi kỹ thuật của xe",
+        "B. Dò tìm nhu cầu thực sự của KH về sản phẩm trong phạm vi tài chính để đưa ra lựa chọn phù hợp nhất",
+        "C. Khám phá thông tin đời tư của khách hàng",
+        "D. Khám phá điểm yếu của đại lý đối thủ"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 95,
+      "section": "sales_process_9mots",
+      "question": "Trong 5 điều then chốt của kỹ năng lắng nghe, bộ phận \"Mắt\" và \"Tim\" thực hiện nhiệm vụ gì?",
+      "options": [
+        "A. Mắt đọc tài liệu, Tim đập bình thường",
+        "B. Mắt quan sát khách hàng, Tim thể hiện sự tận tình chu đáo",
+        "C. Mắt nhìn đồng hồ, Tim đếm thời gian",
+        "D. Mắt nhìn đi chỗ khác, Tim tập trung suy nghĩ"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 96,
+      "section": "sales_process_9mots",
+      "question": "Để thu thập tối đa thông tin từ khách hàng trong bước Khám phá, TVBH nên sử dụng loại câu hỏi nào?",
+      "options": [
+        "A. Chỉ dùng câu hỏi Đóng (Có/Không)",
+        "B. Chỉ dùng câu hỏi Tu từ",
+        "C. Sử dụng kết hợp câu hỏi Mở, Dẫn dắt và câu hỏi Đóng",
+        "D. Không cần hỏi, để khách tự nói"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 97,
+      "section": "sales_process_9mots",
+      "question": "Lỗi sai cơ bản nào TVBH tuyệt đối phải tránh trong bước Khám phá?",
+      "options": [
+        "A. Ghi chép thông tin vào sổ",
+        "B. Giới thiệu, chốt xe trước khi biết khách hàng là ai và thực sự cần gì",
+        "C. Nhắc lại yêu cầu của khách hàng để xác nhận",
+        "D. Mời khách uống nước"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 98,
+      "section": "sales_process_9mots",
+      "question": "Trình tự chuẩn của quy trình \"Giới thiệu 7 điểm vòng quanh xe\" bắt đầu và kết thúc ở đâu?",
+      "options": [
+        "A. Bắt đầu từ Động cơ -> Kết thúc ở Chassis",
+        "B. Bắt đầu từ Ngoại thất cabin -> Kết thúc ở Trang bị tiện nghi trong cabin",
+        "C. Bắt đầu từ Lốp xe -> Kết thúc ở Ngoại thất cabin",
+        "D. Bắt đầu từ Thùng xe -> Kết thúc ở Động cơ"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 99,
+      "section": "sales_process_9mots",
+      "question": "Theo quy trình 7 điểm vòng quanh xe, \"Bình nhiên liệu, hệ thống xử lý khí thải\" nằm ở vị trí số mấy?",
+      "options": [
+        "A. Số 2",
+        "B. Số 4",
+        "C. Số 6",
+        "D. Số 7"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 100,
+      "section": "sales_process_9mots",
+      "question": "Mục đích của hoạt động \"Lái thử\" (Trải nghiệm) là gì?",
+      "options": [
+        "A. Để khách hàng biểu diễn kỹ năng lái xe",
+        "B. Đem lại cho khách hàng trải nghiệm thú vị khi thực sự vận hành và làm chủ chiếc xe",
+        "C. Để kiểm tra mức tiêu hao nhiên liệu thực tế",
+        "D. Để khách hàng chở hàng hóa thử"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 101,
+      "section": "sales_process_9mots",
+      "question": "Quy trình chuẩn bị và thực hiện lái thử xe gồm mấy phần cơ bản?",
+      "options": [
+        "A. 2 (Ký giấy và Lái)",
+        "B. 3 (Giới thiệu, Lái, Về)",
+        "C. 4 (Điền phiếu, Giới thiệu cung đường, KH lái, Khảo sát sau lái thử)",
+        "D. 5"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 102,
+      "section": "sales_process_9mots",
+      "question": "Trong quá trình khách hàng đang thao tác lái thử, TVBH HẠN CHẾ làm điều gì?",
+      "options": [
+        "A. Khen ngợi kỹ năng lái của khách",
+        "B. Hỏi khách hàng khi đang vào cua, phanh gấp hoặc chuyển làn",
+        "C. Hướng dẫn tính năng trên taplo",
+        "D. Chỉ đường cho khách"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 103,
+      "section": "sales_process_9mots",
+      "question": "Khi thăm dò cảm nhận của KH sau khi tăng tốc (lái thử), TVBH nên đặt câu hỏi như thế nào?",
+      "options": [
+        "A. Anh thấy xe này chán không?",
+        "B. Anh có thấy xe này ồn không?",
+        "C. Anh thấy khả năng xe tăng tốc rất mạnh mẽ phải không ạ?",
+        "D. Anh thấy xe này thế nào?"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 104,
+      "section": "sales_process_9mots",
+      "question": "Bước \"Đàm phán\" thường xoay quanh việc xử lý từ chối (Objection Handling). Sự từ chối của KH thường tập trung vào vấn đề gì?",
+      "options": [
+        "A. Giá cả, tính hữu dụng, so sánh với đối thủ cạnh tranh",
+        "B. Thái độ của bảo vệ đại lý",
+        "C. Màu sắc áo của TVBH",
+        "D. Vị trí đặt showroom"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 105,
+      "section": "sales_process_9mots",
+      "question": "Khi khách hàng đưa ra lời từ chối, nguyên tắc tư duy đúng đắn nhất của TVBH là gì?",
+      "options": [
+        "A. Cãi lại để chứng minh mình đúng",
+        "B. Im lặng bỏ đi",
+        "C. Luôn luôn trả lời một câu từ chối bằng một câu hỏi, biến No thành Yes",
+        "D. Giảm giá ngay lập tức"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 106,
+      "section": "sales_process_9mots",
+      "question": "Công thức 3 chữ \"F\" trong xử lý từ chối (Feel - Felt - Found) mang ý nghĩa gì trong tiếng Việt?",
+      "options": [
+        "A. Nhanh chóng - Tập trung - Tìm kiếm",
+        "B. Cảm thấy (Đồng cảm) - Đã từng (Nhiều KH giống vậy) - Đã nhận ra (Giải pháp/Chân lý)",
+        "C. Tìm kiếm - Cảm nhận - Quên đi",
+        "D. Không có ý nghĩa gì"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 107,
+      "section": "sales_process_9mots",
+      "question": "Nếu khách hàng thực sự không có ý định ký hợp đồng ngay hôm nay dù đã cố gắng, TVBH NÊN làm gì?",
+      "options": [
+        "A. Tỏ thái độ bực tức, khó chịu",
+        "B. Ép khách đặt cọc giữ chỗ",
+        "C. Không gây áp lực, cảm ơn, xin giữ liên lạc và gửi thông tin bảng giá cho KH",
+        "D. Phớt lờ và đi tiếp khách khác"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 108,
+      "section": "sales_process_9mots",
+      "question": "Dấu hiệu nào sau đây cho thấy \"Khách hàng Hot\" đã sẵn sàng ra quyết định mua (Tín hiệu mua hàng)?",
+      "options": [
+        "A. \"Giá phụ tùng và bảo dưỡng thế nào?\"",
+        "B. \"Nếu tôi mua hôm nay khi nào được nhận xe?\"",
+        "C. Quay sang hỏi vợ/chồng: \"Em nghĩ sao về chiếc xe này?\"",
+        "D. Tất cả các phương án trên"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 109,
+      "section": "sales_process_9mots",
+      "question": "Khái niệm của bước \"Thăm lại\" (Follow-up) là gì?",
+      "options": [
+        "A. Đòi nợ khách hàng",
+        "B. Ép khách hàng phải mua phụ kiện",
+        "C. Thăm hỏi, giải quyết băn khoăn, làm cho khách hàng quay lại đại lý và thúc đẩy ra quyết định",
+        "D. Đến tận nhà khách hàng ép ký hợp đồng"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 110,
+      "section": "sales_process_9mots",
+      "question": "Theo quy trình, việc liên hệ để \"Thăm lại\" khách hàng nên diễn ra trong khoảng thời gian nào sau lần gặp mặt?",
+      "options": [
+        "A. Trong vòng 1 ngày",
+        "B. Trong vòng 3 ngày",
+        "C. Sau 1 tuần",
+        "D. Sau 1 tháng"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 111,
+      "section": "sales_process_9mots",
+      "question": "Chốt sales (Quyết định) là gì?",
+      "options": [
+        "A. Là lúc khách hàng nhận bàn giao xe",
+        "B. Là bước chuyển đổi KH tiềm năng thành KH thực, KH đồng ý ký hợp đồng và đặt cọc",
+        "C. Là lúc khách hàng đăng ký lái thử",
+        "D. Là lúc khách gọi điện hỏi giá"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 112,
+      "section": "sales_process_9mots",
+      "question": "Tại bước Quyết định, thời gian tối đa để TVBH chuẩn bị và soạn thảo hợp đồng đưa cho khách hàng là bao lâu?",
+      "options": [
+        "A. 15 phút",
+        "B. 30 phút",
+        "C. 45 phút",
+        "D. 60 phút"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 113,
+      "section": "sales_process_9mots",
+      "question": "Trong lúc chờ soạn thảo hợp đồng, TVBH cần có hành động tinh tế nào để khách hàng cảm thấy thoải mái?",
+      "options": [
+        "A. Bật nhạc sàn thật to",
+        "B. Bổ sung đồ uống (nước/cafe) cho khách hàng",
+        "C. Rời đi và không nói gì",
+        "D. Đề nghị khách hàng ra ngoài hút thuốc"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 114,
+      "section": "sales_process_9mots",
+      "question": "Để soạn thảo hợp đồng chính xác, TVBH cần thu thập đủ 5 thông tin cơ bản nào của Khách hàng?",
+      "options": [
+        "A. Họ tên/Tên công ty, Địa chỉ, CMND/Căn cước/MST, Số điện thoại, Người đại diện",
+        "B. Họ tên, Tôn giáo, Sở thích, Chiều cao, Cân nặng",
+        "C. Số tài khoản, Mật khẩu, Tên, Tuổi, Quê quán",
+        "D. Tên, Facebook, Zalo, Tiktok, Instagram"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 115,
+      "section": "sales_process_9mots",
+      "question": "Sau khi ký hợp đồng và nhận cọc, TVBH cần hướng dẫn rõ ràng cho khách hàng về vấn đề gì tiếp theo?",
+      "options": [
+        "A. Chỗ đổ xăng gần nhất",
+        "B. Thủ tục thanh toán các lần tiếp theo, thủ tục ngân hàng (nếu có) và lịch trình giao xe",
+        "C. Cách chạy rốt-đa động cơ",
+        "D. Cách tự thay lốp dự phòng"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 116,
+      "section": "sales_process_9mots",
+      "question": "Theo định nghĩa 9MOTs, thời điểm \"Giao xe / Mua hàng\" có ý nghĩa gì đối với khách hàng?",
+      "options": [
+        "A. Là lúc khách hàng phải trả thêm tiền",
+        "B. Là lúc chiếc xe chính thức thuộc sở hữu của khách, bắt đầu tạo ra lợi nhuận cho hoạt động kinh doanh của họ",
+        "C. Là lúc TVBH hết trách nhiệm",
+        "D. Là lúc đại lý thu hồi xe"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 117,
+      "section": "sales_process_9mots",
+      "question": "Quy trình Giao xe chuẩn của Hyundai CV bao gồm bao nhiêu bước?",
+      "options": [
+        "A. 5 bước",
+        "B. 6 bước",
+        "C. 7 bước",
+        "D. 8 bước"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 118,
+      "section": "sales_process_9mots",
+      "question": "Bước đầu tiên (số 1) trong quy trình 8 bước Giao xe là gì?",
+      "options": [
+        "A. Chụp ảnh lưu niệm",
+        "B. Giải thích sổ Bảo hành và sách Hướng dẫn sử dụng",
+        "C. Tiễn khách ra về",
+        "D. Giới thiệu với cố vấn dịch vụ"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 119,
+      "section": "sales_process_9mots",
+      "question": "Trong buổi lễ giao xe, TVBH có trách nhiệm kết nối khách hàng với bộ phận nào của Đại lý để hỗ trợ sau này?",
+      "options": [
+        "A. Kế toán trưởng",
+        "B. Phòng Hành chính Nhân sự",
+        "C. Phòng Dịch vụ (Giám đốc/Cố vấn dịch vụ)",
+        "D. Bảo vệ đại lý"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 120,
+      "section": "sales_process_9mots",
+      "question": "Tại sao hoạt động \"Chăm sóc sau bán hàng\" lại mang tính sống còn đối với Đại lý và TVBH?",
+      "options": [
+        "A. Vì quy định bắt buộc phải làm cho có",
+        "B. Vì chi phí tìm 1 khách hàng mới tốn gấp 10 lần việc chăm sóc khách hàng cũ, và 80% giao dịch tương lai đến từ khách hàng quen biết",
+        "C. Để được nhận thêm lương cơ bản",
+        "D. Để khách hàng mời đi ăn uống"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 121,
+      "section": "sales_process_9mots",
+      "question": "Khi gọi điện chăm sóc sau bán hàng, nếu khách hàng báo đang bận không tiện nói chuyện, TVBH nên làm gì?",
+      "options": [
+        "A. Cố gắng nói thật nhanh trong 10 giây",
+        "B. Cúp máy ngay lập tức",
+        "C. Xin lỗi và xác nhận lại thời gian cụ thể (ngày/giờ) phù hợp để gọi lại",
+        "D. Nhắn tin trách móc khách hàng"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 122,
+      "section": "sales_process_9mots",
+      "question": "Để hoạt động chăm sóc khách hàng mang lại cơ hội bán hàng mới (Referral), TVBH KHÔNG QUÊN làm gì ở cuối cuộc gọi?",
+      "options": [
+        "A. Xin khách hàng thêm tiền hoa hồng",
+        "B. Nhờ khách hàng giới thiệu người quen, bạn bè nếu họ có nhu cầu mua xe",
+        "C. Ép khách mua thêm xe nữa",
+        "D. Đề nghị khách hàng đổi xe"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 123,
+      "section": "sales_process_9mots",
+      "question": "Nếu khách hàng mua lô (Dự án) tỏ thái độ không muốn bị gọi điện làm phiền, TVBH có thể linh hoạt dùng cách nào để duy trì CSKH?",
+      "options": [
+        "A. Chặn số khách hàng",
+        "B. Nhắn tin/Email thông báo: \"Nếu Anh/Chị có bất kỳ thắc mắc gì, vui lòng liên hệ em qua số điện thoại/email này...\"",
+        "C. Dùng số điện thoại khác gọi liên tục",
+        "D. Xóa dữ liệu khách hàng"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 124,
+      "section": "sales_process_9mots",
+      "question": "Hành động \"Ghi lại những khoảnh khắc đáng nhớ của khách hàng bằng việc chụp ảnh, tặng hoa\" nằm ở bước nào trong quy trình 9MOTs?",
+      "options": [
+        "A. Gặp mặt",
+        "B. Đàm phán",
+        "C. Mua hàng (Giao xe)",
+        "D. Chăm sóc sau bán"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 125,
+      "section": "sales_process_9mots",
+      "question": "Lời phàn nàn của KH: \"Xe Hyundai giá đắt quá, xe Thaco cùng tải trọng rẻ hơn nhiều\" thuộc nhóm từ chối nào?",
+      "options": [
+        "A. Từ chối về Giá cả / So sánh đối thủ",
+        "B. Từ chối về tính hữu dụng",
+        "C. Từ chối về quyền quyết định",
+        "D. Từ chối về thời gian"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 126,
+      "section": "sales_process_9mots",
+      "question": "Việc TVBH chủ động \"Lên danh sách, kiểm tra lịch sử liên hệ và chuẩn bị kịch bản\" thuộc bước nào trong Telesales?",
+      "options": [
+        "A. Bước Chuẩn bị trước khi gọi",
+        "B. Bước Thực hiện cuộc gọi",
+        "C. Bước Kết thúc cuộc gọi",
+        "D. Không thuộc bước nào"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 127,
+      "section": "sales_process_9mots",
+      "question": "Sự khác biệt cốt lõi giữa quy trình bán hàng xe Thương mại (9MOTs) so với Xe con là gì?",
+      "options": [
+        "A. Nhấn mạnh tính giải trí nhiều hơn",
+        "B. Rất quan tâm đến bài toán \"Hiệu quả đầu tư / Lợi nhuận\" của chiếc xe mang lại cho KH",
+        "C. Không cho phép lái thử",
+        "D. Không cần hợp đồng"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 128,
+      "section": "sales_process_9mots",
+      "question": "Trong bước Gặp mặt, khi mời nước khách hàng, thao tác nào thể hiện sự tinh tế và chuyên nghiệp nhất?",
+      "options": [
+        "A. Hỏi khách: \"Anh uống gì em mua?\"",
+        "B. Dùng Menu đồ uống (có sẵn mật khẩu Wifi) để khách hàng dễ dàng lựa chọn",
+        "C. Rót sẵn nước lọc ép khách uống",
+        "D. Chỉ cho khách chỗ lấy nước tự phục vụ"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 129,
+      "section": "sales_process_9mots",
+      "question": "Ý nghĩa của việc \"Đồng bộ hóa quy trình 9MOTs\" trên toàn hệ thống Đại lý HTCV là gì?",
+      "options": [
+        "A. Gây khó khăn cho TVBH",
+        "B. Đảm bảo trải nghiệm nhất quán, chuyên nghiệp và nâng tầm thương hiệu Hyundai tại Việt Nam",
+        "C. Giảm bớt số lượng nhân viên",
+        "D. Để giám sát giờ giấc làm việc"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 130,
+      "section": "sales_process_9mots",
+      "question": "Theo tư duy xử lý từ chối, \"Nếu kết nối và khai thác nhu cầu đủ tốt ở bước Khám phá thì...\" điều gì sẽ xảy ra?",
+      "options": [
+        "A. Sẽ bị khách hàng ghét",
+        "B. Sẽ không phải xử lý từ chối ở bước Đàm phán",
+        "C. Khách hàng sẽ không mua xe",
+        "D. TVBH sẽ bị giảm hoa hồng"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 131,
+      "section": "sales_process_9mots",
+      "question": "Mục tiêu cốt lõi của bước \"Quyết định\" là gì?",
+      "options": [
+        "A. Để khách hàng phân vân thêm",
+        "B. Đạt được sự đồng thuận, cam kết bằng văn bản (Ký Hợp đồng) và thu tiền đặt cọc",
+        "C. Tranh cãi thắng khách hàng",
+        "D. Chỉ để xin chữ ký khảo sát"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 132,
+      "section": "sales_process_9mots",
+      "question": "Tại sao TVBH KHÔNG ĐƯỢC báo giá cuối cùng (giá nét) ngay qua điện thoại trong bước Nhận thức?",
+      "options": [
+        "A. Vì TVBH không nhớ giá",
+        "B. Vì dễ đánh mất \"cớ\" để mời khách hàng đến Showroom gặp mặt trực tiếp và trải nghiệm xe",
+        "C. Vì cước điện thoại đắt",
+        "D. Vì sợ đối thủ nghe lén"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 133,
+      "section": "sales_process_9mots",
+      "question": "\"Xác nhận lại nhu cầu của KH\" vào cuối bước Khám phá giúp giải quyết vấn đề gì?",
+      "options": [
+        "A. Thể hiện TVBH đã lắng nghe, hiểu đúng ý khách và thu hẹp rủi ro tư vấn sai sản phẩm",
+        "B. Kéo dài thời gian tiếp khách",
+        "C. Ép khách hàng phải nói thêm",
+        "D. Tạo lý do để từ chối bán hàng"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 134,
+      "section": "sales_process_9mots",
+      "question": "Hành động \"Cùng khách hàng kiểm tra xe thật kỹ (Nội, ngoại thất, phụ kiện) trước khi bàn giao\" có tác dụng gì?",
+      "options": [
+        "A. Tìm lỗi để trừ lương bộ phận kỹ thuật",
+        "B. Tạo sự an tâm tuyệt đối, minh bạch và tránh tranh chấp, khiếu nại sau khi xe rời khỏi Đại lý",
+        "C. Làm mất thời gian của khách",
+        "D. Để tính thêm tiền dịch vụ"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 135,
+      "section": "sales_process_9mots",
+      "question": "Tín hiệu: \"Giá phụ kiện lắp thêm thùng bảo ôn này tính như thế nào em?\" là minh chứng cho việc khách hàng đang ở trạng thái nào?",
+      "options": [
+        "A. Khách hàng đang muốn từ chối",
+        "B. Khách hàng chỉ hỏi cho vui",
+        "C. Tín hiệu thuận mua (Mua hàng)",
+        "D. Khách hàng muốn xin việc tại đại lý"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 136,
+      "section": "sales_process_9mots",
+      "question": "Khi đàm phán, nếu khách hàng liên tục so sánh và chê bai sản phẩm, TVBH nên duy trì thái độ như thế nào?",
+      "options": [
+        "A. Tranh cãi gay gắt để bảo vệ sản phẩm",
+        "B. Bỏ mặc khách hàng tự xem",
+        "C. Bình tĩnh lắng nghe, không ngắt lời, đồng cảm và dùng kỹ thuật Feel-Felt-Found để tháo gỡ",
+        "D. Đuổi khách hàng ra khỏi Showroom"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 137,
+      "section": "sales_process_9mots",
+      "question": "Trong bộ quy tắc 3C của việc chốt Sales, chữ C đầu tiên \"Có kịch bản chốt Sale\" đóng vai trò gì?",
+      "options": [
+        "A. Gây nhiễu thông tin",
+        "B. Chuẩn bị sẵn sàng các luận điểm, gói khuyến mãi và tài liệu hỗ trợ để tự tin dẫn dắt giao dịch",
+        "C. Giúp TVBH đọc như học thuộc lòng",
+        "D. Chỉ là lý thuyết không áp dụng được"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 138,
+      "section": "sales_process_9mots",
+      "question": "Nếu xe chưa sẵn sàng giao theo lịch hẹn vì lý do khách quan (ngân hàng chậm giải ngân, hồ sơ gốc chưa về), TVBH phải làm gì?",
+      "options": [
+        "A. Cắt liên lạc trốn tránh khách",
+        "B. Đổ lỗi hoàn toàn cho bộ phận Hành chính",
+        "C. Chủ động liên hệ báo trước cho khách hàng, giải thích rõ lý do, xin lỗi và cập nhật lịch giao mới",
+        "D. Giao xe không có giấy tờ"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 139,
+      "section": "sales_process_9mots",
+      "question": "Theo \"Đồ thị cảm xúc mua hàng\", cảm xúc của khách hàng đạt ĐỈNH ĐIỂM (hào hứng nhất) ở giai đoạn nào?",
+      "options": [
+        "A. Khi vừa gọi điện thoại",
+        "B. Lúc làm thủ tục ngân hàng",
+        "C. Lúc Giao xe (Mua hàng)",
+        "D. Lúc xe hết hạn bảo hành"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 140,
+      "section": "sales_process_9mots",
+      "question": "Quy trình 9MOTs không chỉ là một công cụ bán hàng mà còn là một chiến lược để xây dựng điều gì cho Đại lý?",
+      "options": [
+        "A. Nguồn thu nhập cá nhân cho TVBH",
+        "B. Danh sách đối thủ cạnh tranh",
+        "C. Trải nghiệm khách hàng vượt trội và mạng lưới Khách hàng trung thành trọn đời",
+        "D. Cách thức đối phó với nhà máy"
+      ],
+      "answer": "C"
+    }
+  ],
+  "product_technical": [
+    {
+      "id": 141,
+      "section": "product_technical",
+      "question": "Theo quy định của Bộ GTVT, tiêu chuẩn khí thải Euro 5 bắt buộc áp dụng cho tất cả các loại xe ô tô sản xuất, lắp ráp và nhập khẩu mới kể từ thời điểm nào?",
+      "options": [
+        "A. 01/01/2021",
+        "B.01/01/2022",
+        "C. 01/01/2023",
+        "D. 01/01/2024"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 142,
+      "section": "product_technical",
+      "question": "Công nghệ xử lý khí thải cốt lõi được áp dụng trên các dòng xe tải thương mại Hyundai đạt tiêu chuẩn Euro 5 (đang phân phối hiện tại) là gì?",
+      "options": [
+        "A. Công nghệ SCR (Dùng Ure)",
+        "B.Công nghệ DOC + DPF",
+        "C. Công nghệ EGR + PMC/DPF (Không dùng Ure)",
+        "D. Hệ thống tuần hoàn nước làm mát"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 143,
+      "section": "product_technical",
+      "question": "Công nghệ xử lý khí thải SCR đang được các đối thủ cạnh tranh của Hyundai (như Thaco, Isuzu, Hino, xe Trung Quốc...) áp dụng có đặc điểm bắt buộc nào?",
+      "options": [
+        "A. Bắt buộc phải sử dụng dung dịch Adblue (Ure 32,5%)",
+        "B.Chỉ cần sử dụng nước cất",
+        "C. Không cần bảo dưỡng định kỳ",
+        "D. Giúp xe chạy bằng điện"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 144,
+      "section": "product_technical",
+      "question": "Nguyên lý hoạt động của hệ thống Tuần hoàn khí xả (EGR) trên xe Hyundai là gì?",
+      "options": [
+        "A. Phun trực tiếp Ure vào buồng đốt",
+        "B.Đưa một lượng khí thải quay lại đường nạp, giảm nồng độ O2, hạ nhiệt độ cháy trong xi-lanh để giảm NOx",
+        "C. Dùng nhiệt độ cao đốt cháy vi hạt",
+        "D. Lọc bụi bằng than hoạt tính"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 145,
+      "section": "product_technical",
+      "question": "Theo phân tích, nhược điểm lớn nhất ảnh hưởng trực tiếp đến việc vận hành của hệ thống SCR (so với EGR) nếu xe vô tình hết dung dịch Ure dọc đường là gì?",
+      "options": [
+        "A. Gây nổ động cơ",
+        "B.Xe chạy bốc hơn bình thường",
+        "C. Công suất động cơ bị giới hạn, muốn hoạt động lại bình thường phải dùng thiết bị chuyên dụng để tái khởi động",
+        "D. Mức tiêu hao nhiên liệu giảm đi"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 146,
+      "section": "product_technical",
+      "question": "Đối với các dòng xe sử dụng hệ thống SCR của đối thủ, mức tiêu hao dung dịch Ure trung bình được tính toán là khoảng bao nhiêu?",
+      "options": [
+        "A. 1 - 2 lít / 100 lít dầu",
+        "B.3 - 6 lít / 100 lít dầu",
+        "C. 8 - 10 lít / 100 lít dầu",
+        "D. 10 - 15 lít / 100 lít dầu"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 147,
+      "section": "product_technical",
+      "question": "Theo lộ trình phát triển của HTCV, đối với các sản phẩm của Hyundai đạt tiêu chuẩn Euro 6 trở lên, hệ thống xử lý khí thải sẽ có sự thay đổi gì?",
+      "options": [
+        "A. Chỉ dùng thuần điện",
+        "B.Bỏ hoàn toàn hệ thống EGR",
+        "C. Bắt buộc trang bị thêm hệ thống SCR (dùng Ure) bên cạnh EGR + PMC/DPF",
+        "D. Sử dụng công nghệ lai (Hybrid)"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 148,
+      "section": "product_technical",
+      "question": "Động cơ thế hệ mới mã D6HA trang bị trên xe tải hạng nặng Hyundai Euro 5 có dung tích xi-lanh là bao nhiêu?",
+      "options": [
+        "A. 7,790 cc",
+        "B.9,960 cc",
+        "C. 10,520 cc",
+        "D. 12,742 cc"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 149,
+      "section": "product_technical",
+      "question": "So với động cơ D6CC (Euro 4), động cơ D6HA (Euro 5) có ưu điểm nổi bật nào về mặt kỹ thuật?",
+      "options": [
+        "A. Kích thước to gấp đôi",
+        "B.Dung tích xi-lanh lớn hơn nhưng tiêu hao ít nhiên liệu hơn",
+        "C. Dung tích xi-lanh nhỏ hơn nhưng đạt công suất và mô-men xoắn tương đương tại tốc độ vòng tua thấp hơn",
+        "D. Không sử dụng dầu Diesel"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 150,
+      "section": "product_technical",
+      "question": "Hộp số trang bị trên các dòng xe tải nặng Hyundai được cung cấp bởi các thương hiệu uy tín toàn cầu nào?",
+      "options": [
+        "A. Aisin và Jatco",
+        "B.ZF (Đức) và Transys (Hàn Quốc)",
+        "C. Fast và Eaton",
+        "D. Allison và Magna"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 151,
+      "section": "product_technical",
+      "question": "Công nghệ đồng tốc nào được sử dụng trong hộp số xe tải Hyundai giúp việc ra vào số nhẹ nhàng, mượt mà và bền bỉ hơn?",
+      "options": [
+        "A. Đồng tốc đơn",
+        "B.Đồng tốc vô cấp",
+        "C. Đồng tốc kép",
+        "D. Đồng tốc điện tử"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 152,
+      "section": "product_technical",
+      "question": "Dựa theo tài liệu thông số kỹ thuật xe tảiหนัก, công thức bánh xe \"10 x 4\" được hiểu như thế nào?",
+      "options": [
+        "A. Xe có 5 trục, trong đó 2 trục sau là trục chủ động",
+        "B.Xe có 10 trục, 4 trục chủ động",
+        "C. Xe có 4 trục, 2 trục sau là trục chủ động",
+        "D. Xe 10 bánh, dẫn động 4 bánh"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 153,
+      "section": "product_technical",
+      "question": "Dựa theo tài liệu thông số kỹ thuật, công thức bánh xe \"6 x 4\" được hiểu như thế nào?",
+      "options": [
+        "A. Xe có 3 trục, trong đó 1 trục sau là trục chủ động",
+        "B.Xe có 6 trục, 4 trục chủ động",
+        "C. Xe có 3 trục, trong đó 2 trục sau là trục chủ động",
+        "D. Xe có 4 trục, 2 trục sau là trục chủ động"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 154,
+      "section": "product_technical",
+      "question": "Động cơ D6HA công suất 420 Ps trên xe tải nặng Hyundai được kết hợp với loại hộp số ZF nào?",
+      "options": [
+        "A. Hộp số 10 tiến / 2 lùi",
+        "B.Hộp số 12 tiến / 2 lùi",
+        "C. Hộp số 16 tiến / 2 lùi (16F/2R)",
+        "D. Hộp số tự động 6 cấp"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 155,
+      "section": "product_technical",
+      "question": "Để tăng độ bền và chống rỉ sét, vỏ thân vỏ dòng xe khách cao cấp Hyundai Universe được áp dụng phương pháp sơn nào?",
+      "options": [
+        "A. Sơn tĩnh điện bột",
+        "B.Sơn mạ điện nhúng toàn thân (ED) - qua 11 bể",
+        "C. Sơn sấy hồng ngoại",
+        "D. Sơn phủ gầm thủ công"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 156,
+      "section": "product_technical",
+      "question": "Theo QCVN 09:2024 của Bộ GTVT, thuật ngữ \"Quãng đường sử dụng năng lượng điện (Electric range)\" dùng cho xe thuần điện/Hybrid điện được định nghĩa là gì?",
+      "options": [
+        "A. Quãng đường xe chạy được cho đến khi hỏng pin",
+        "B.Tuổi thọ của bình ắc quy",
+        "C. Khoảng cách xe có thể đi được khi sử dụng năng lượng điện trong một lần sạc đầy",
+        "D. Độ dài của dây sạc điện"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 157,
+      "section": "product_technical",
+      "question": "Xe buýt điện Hyundai Elec City (Zero Emission Bus) được trang bị loại Pin và dung lượng là bao nhiêu?",
+      "options": [
+        "A. Pin Ni-MH, 120 kWh",
+        "B.Pin Lithium Ion Polymer, 256 kWh",
+        "C. Pin nhiên liệu Hydro, 845 Lít",
+        "D. Pin Axit-chì, 78.4 kWh"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 158,
+      "section": "product_technical",
+      "question": "Dòng xe tải XCIENT Fuel Cell của Hyundai sử dụng công nghệ bình chứa Hydro với tổng thể tích là bao nhiêu?",
+      "options": [
+        "A. 400 Lít",
+        "B.600 Lít",
+        "C. 845 Lít (gồm 5 bình x 169L)",
+        "D. 1,000 Lít"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 159,
+      "section": "product_technical",
+      "question": "Theo QCVN 09:2024, thuật ngữ \"Cổng sạc trên xe (Vehicle inlet)\" mang ý nghĩa gì?",
+      "options": [
+        "A. Cổng USB để cắm sạc điện thoại trên xe",
+        "B.Lỗ châm dung dịch Ure",
+        "C. Bình chứa nhiên liệu phụ",
+        "D. Thiết bị trên xe để cắm đầu nối sạc nhằm mục đích truyền năng lượng điện từ nguồn cung cấp bên ngoài vào xe"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 160,
+      "section": "product_technical",
+      "question": "Điểm nhận diện ngoại thất mặt bên mới nhất của dòng xe tải Hyundai (N250/N250SL...) là gì?",
+      "options": [
+        "A. Tem Model xe và tem trang trí kiểu mới",
+        "B.Kính hậu mạ crom",
+        "C. Ốp la-zăng bằng hợp kim nhôm",
+        "D. Tem chữ nổi mạ vàng"
+      ],
+      "answer": "A"
+    }
+  ],
+  "project_sales": [
+    {
+      "id": 161,
+      "section": "project_sales",
+      "question": "Theo quy định, một dự án được ghi nhận là \"hoàn thành\" khi nào?",
+      "options": [
+        "A. Khi khách hàng thanh toán đủ 100% tiền",
+        "B. Khi lô xe hoàn thành đăng ký, đăng kiểm (trừ xe An ninh Quốc phòng)",
+        "C. Khi hợp đồng được ký kết",
+        "D. Khi xe được giao đến kho của khách hàng"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 162,
+      "section": "project_sales",
+      "question": "Giao dịch bán hàng dự án hợp lệ được thực hiện giữa Đại lý HTCV và đối tượng khách hàng nào?",
+      "options": [
+        "A. Công ty thương mại mua đi bán lại",
+        "B. Xưởng đóng thùng chuyên dụng",
+        "C. Người mua là người sử dụng cuối (cá nhân, tổ chức, cty thuê tài chính)",
+        "D. Showroom xe cũ"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 163,
+      "section": "project_sales",
+      "question": "Đối với hình thức \"Dự án Thầu\", quy định về số lượng xe tối thiểu để tạo thành 1 hợp đồng dự án là bao nhiêu?",
+      "options": [
+        "A. Lớn hơn 1 xe (áp dụng tất cả chủng loại xe)",
+        "B. Lớn hơn 3 xe",
+        "C. Lớn hơn 5 xe",
+        "D. Lớn hơn 10 xe"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 164,
+      "section": "project_sales",
+      "question": "Đối với dự án \"Mua sắm trực tiếp\", số lượng xe tối thiểu trên 1 hợp đồng đối với nhóm xe tải nhẹ (LT), tải van (VT) và Solati là bao nhiêu?",
+      "options": [
+        "A. > 1 xe",
+        "B. > 3 xe",
+        "C. > 5 xe",
+        "D. > 10 xe"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 165,
+      "section": "project_sales",
+      "question": "Đối với dự án \"Mua sắm trực tiếp\", số lượng xe tối thiểu trên 1 hợp đồng đối với xe tải nặng (HDT), County và Universe là bao nhiêu?",
+      "options": [
+        "A. > 1 xe",
+        "B. > 3 xe",
+        "C. > 5 xe",
+        "D. > 10 xe"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 166,
+      "section": "project_sales",
+      "question": "Tiêu chí để phân loại \"Khách hàng dự án Tiêu chuẩn\" là cá nhân/tổ chức đang sở hữu hoặc vận hành số lượng xe bao nhiêu?",
+      "options": [
+        "A. > 10 xe TM hoặc > 5 xe Hyundai",
+        "B. > 20 xe TM hoặc > 10 xe Hyundai",
+        "C. > 40 xe TM các loại hoặc > 20 xe Hyundai",
+        "D. > 100 xe TM hoặc > 50 xe Hyundai"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 167,
+      "section": "project_sales",
+      "question": "Tiêu chí để phân loại \"Khách hàng dự án Lớn\" là cá nhân/tổ chức đang sở hữu hoặc vận hành số lượng xe bao nhiêu?",
+      "options": [
+        "A. > 40 xe TM các loại hoặc > 20 xe Hyundai",
+        "B. > 50 xe TM hoặc > 30 xe Hyundai",
+        "C. > 100 xe TM các loại hoặc > 50 xe Hyundai",
+        "D. > 200 xe TM hoặc > 100 xe Hyundai"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 168,
+      "section": "project_sales",
+      "question": "Trong quá trình triển khai dự án, đơn vị nào chịu trách nhiệm chính và chủ động trong việc bán hàng, chăm sóc khách hàng dự án?",
+      "options": [
+        "A. Đại lý HTCV",
+        "B. Phòng Dự án HTCV",
+        "C. Tập đoàn HMC",
+        "D. Bộ phận Marketing HTCV"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 169,
+      "section": "project_sales",
+      "question": "Đối với các dự án lớn, trọng yếu, đặc biệt (như An ninh - Quốc phòng) mà Đại lý chưa tự triển khai được, cơ chế phối hợp sẽ như thế nào?",
+      "options": [
+        "A. Đại lý tự phải tìm cách giải quyết",
+        "B. HTCV sẽ đóng vai trò chủ đạo",
+        "C. Hủy bỏ không tham gia dự án",
+        "D. Chuyển cho đại lý hãng khác"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 170,
+      "section": "project_sales",
+      "question": "Quy trình phối hợp triển khai Đăng ký dự án giữa Đại lý và HTCV gồm bao nhiêu bước cơ bản?",
+      "options": [
+        "A. 2 bước",
+        "B. 3 bước",
+        "C. 4 bước (Đăng ký -> Ghi nhận -> Xác nhận -> Triển khai hỗ trợ)",
+        "D. 5 bước"
+      ],
+      "answer": "C,"
+    },
+    {
+      "id": 171,
+      "section": "project_sales",
+      "question": "Thời hạn xem xét hiệu lực cho việc đăng ký một dự án (tính từ ngày ĐL gửi mail đăng ký tới khi KH chốt mua trực tiếp hoặc khi KHLCNT đăng lên mạng đấu thầu) là bao lâu?",
+      "options": [
+        "A. Trong vòng 15 ngày",
+        "B. Trong vòng 30 ngày",
+        "C. Trong vòng 45 ngày",
+        "D. Trong vòng 60 ngày"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 172,
+      "section": "project_sales",
+      "question": "Trường hợp Đại lý đã đăng ký dự án trên hệ thống mà gói thầu chưa triển khai đúng kế hoạch, Đại lý cần làm gì tiếp theo?",
+      "options": [
+        "A. Chờ đợi vô thời hạn",
+        "B. Tự động hủy dự án",
+        "C. Phải/Được phép đăng ký lại lần 2, lần 3...",
+        "D. Đăng ký dự án với tên gọi khác"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 173,
+      "section": "project_sales",
+      "question": "Đối tượng dự án nào sau đây KHÔNG được HTCV ưu tiên hỗ trợ?",
+      "options": [
+        "A. Dự án Đại lý trực tiếp tham gia bán cho người sử dụng cuối",
+        "B. Dự án bán cho các Công ty thương mại không phải khách hàng cuối cùng",
+        "C. Dự án cung cấp xe tải thùng tiêu chuẩn",
+        "D. Dự án cung cấp xe khách Universe"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 174,
+      "section": "project_sales",
+      "question": "Dòng sản phẩm nào sau đây thuộc diện \"Ưu tiên hỗ trợ mức cao nhất\" của HTCV trong bán hàng dự án?",
+      "options": [
+        "A. Các xe chuyên dùng phức tạp mà đại lý chưa tự sản xuất được",
+        "B. Các dự án có nhiều loại phương tiện mà xe HTCV chỉ là phần phụ",
+        "C. Các dòng xe hoàn thiện: xe khách, HD1000, tải thùng tiêu chuẩn",
+        "D. Các xe không có Giấy chứng nhận kiểu loại"
+      ],
+      "answer": "C,"
+    },
+    {
+      "id": 175,
+      "section": "project_sales",
+      "question": "Nguyên tắc để HTCV xét duyệt ưu tiên hỗ trợ khi có nhiều Đại lý cùng tham gia một dự án là gì?",
+      "options": [
+        "A. Đại lý ở gần khách hàng nhất",
+        "B. Đại lý đăng ký dự án sớm nhất, đúng thời hạn quy định",
+        "C. Đại lý có doanh số bán lẻ tốt nhất",
+        "D. Đại lý đưa ra giá rẻ nhất"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 176,
+      "section": "project_sales",
+      "question": "Tần suất và thời hạn gửi \"Báo cáo bán hàng dự án\" định kỳ lên HTCV được quy định như thế nào?",
+      "options": [
+        "A. 1 lần/tuần vào chiều thứ Sáu",
+        "B. 1 lần/tháng vào ngày mùng 5 đầu tháng",
+        "C. 1 lần/tháng vào ngày cuối cùng hàng tháng",
+        "D. 1 lần/quý"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 177,
+      "section": "project_sales",
+      "question": "Quy chuẩn đặt tên Email khi gửi báo cáo bán hàng dự án định kỳ là gì?",
+      "options": [
+        "A. Báo cáo dự án + [Tên Đại lý]",
+        "B. Báo cáo bán hàng dự án + tháng",
+        "C. Báo cáo dự án tháng... + mã Đại lý",
+        "D. BC Dự án + [Tháng]"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 178,
+      "section": "project_sales",
+      "question": "Quy chuẩn đặt tên File báo cáo đính kèm gửi lên HTCV là gì?",
+      "options": [
+        "A. Báo cáo bán hàng dự án + tháng + mã Đại lý",
+        "B. Báo cáo bán hàng dự án + tháng",
+        "C. File báo cáo dự án [Tên Đại lý]",
+        "D. Danh sách khách hàng dự án"
+      ],
+      "answer": "A,"
+    },
+    {
+      "id": 179,
+      "section": "project_sales",
+      "question": "Theo quy định, mỗi Đại lý phải bố trí tối thiểu bao nhiêu nhân sự đảm nhiệm mảng bán hàng dự án?",
+      "options": [
+        "A. 1 nhân sự kiêm nhiệm",
+        "B. Tối thiểu 2 nhân sự (1 đầu mối triển khai làm việc và 1 admin làm báo cáo)",
+        "C. 3 nhân sự",
+        "D. Không bắt buộc, ai rảnh thì làm"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 180,
+      "section": "project_sales",
+      "question": "Nếu Đại lý tự ý thực hiện các trường hợp đặc biệt không tuân thủ quy định mà không thông báo trước hoặc chưa được HTCV đồng ý, hậu quả là gì?",
+      "options": [
+        "A. Đại lý vẫn nhận được chiết khấu 50%",
+        "B. HTCV sẽ linh động bỏ qua lần đầu",
+        "C. HTCV từ chối thực hiện các hỗ trợ (nếu có)",
+        "D. Khách hàng sẽ được nhận xe miễn phí"
+      ],
+      "answer": "C"
+    }
+  ],
+  "scenario_questions": [
+    {
+      "id": 181,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khách hàng đang phàn nàn xe tải (sử dụng động cơ D4CC) phát ra tiếng ồn \"ù ù\" rất lớn khi vận hành. Nguyên nhân kỹ thuật bạn cần giải thích là gì?",
+      "options": [
+        "A. Do lỗi hộp số",
+        "B. Do quạt làm mát ly hợp đóng hoàn toàn khi nhiệt độ nước làm mát vượt ngưỡng 105°C để tản nhiệt tối đa",
+        "C. Do xe hết dầu",
+        "D. Do lỗi ống xả"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 182,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khách hàng hỏi một vấn đề kỹ thuật khó (VD: nghẹt bầu lọc khí thải Solati) mà bạn chưa nắm rõ. Nguyên tắc xử lý ĐẦU TIÊN của TVBH là gì?",
+      "options": [
+        "A. Đoán đại một lý do để khách hàng yên tâm",
+        "B. Lờ đi và chuyển sang chủ đề khác",
+        "C. Tuyệt đối không dùng thông tin chưa xác thực để giải thích, yêu cầu bộ phận Kỹ thuật hỗ trợ ngay",
+        "D. Bảo khách hàng tự mang ra gara ngoài sửa"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 183,
+      "section": "scenario_questions",
+      "question": "Khi khách hàng nhận xét: \"Động cơ xe này khỏe hơn xe kia\", TVBH cần hiểu thuật ngữ \"khỏe\" ở đây tương ứng với thông số kỹ thuật nào trên Catalog?",
+      "options": [
+        "A. Công suất cực đại",
+        "B. Dung tích xi-lanh",
+        "C. Vòng tua máy",
+        "D. Sức kéo sinh ra ở Mô-men xoắn tối đa"
+      ],
+      "answer": "D"
+    },
+    {
+      "id": 184,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khách hàng hỏi về các thông số và tính năng chi tiết của lốp xe đang sử dụng trên xe trưng bày. Bạn có thể tìm thấy các thông tin này ở đâu nhanh nhất?",
+      "options": [
+        "A. Lên Google tìm kiếm",
+        "B. Gọi điện hỏi Giám đốc",
+        "C. Sử dụng tài liệu hãng cung cấp hoặc đọc trực tiếp các thông số dập trên mặt lốp/hông lốp",
+        "D. Hỏi các khách hàng khác"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 185,
+      "section": "scenario_questions",
+      "question": "Khi khách hàng thắc mắc tại sao lốp trước lại thiết kế kiểu \"hoa dọc\" còn lốp sau là kiểu \"hoa ngang\", TVBH giải thích thế nào là ĐÚNG kỹ thuật?",
+      "options": [
+        "A. Vì lốp hoa ngang rẻ hơn",
+        "B. Lốp hoa dọc dẫn hướng tốt nên lắp trục trước; lốp hoa ngang có lực bám đường tốt nên lắp trục sau để leo đèo dốc",
+        "C. Lắp ngẫu nhiên không có ý đồ gì",
+        "D. Vì nhà máy hết lốp hoa dọc"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 186,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khách hàng chạy đường nông thôn, chê xe đi số 3 thì thừa đà, số 4 thì thiếu đà. Bạn giải thích lợi ích của việc xe tải nặng có \"Hộp số nhiều tay số\" như thế nào?",
+      "options": [
+        "A. Giúp xe chạy nhanh hơn đối thủ",
+        "B. Hộp số nhiều cấp cung cấp thêm tay số trung gian (VD: số 3.5), giúp đáp ứng vòng tua thấp, tránh thừa/thiếu đà và tiết kiệm nhiên liệu hơn",
+        "C. Giúp xe chở được nặng gấp đôi",
+        "D. Để thiết kế cần số đẹp hơn"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 187,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khách hàng phân vân mua xe khách Universe giữa thương hiệu HTCV và Tracomeco. Luận điểm TỐT NHẤT để thuyết phục khách hàng là gì?",
+      "options": [
+        "A. Xe Tracomeco đắt hơn rất nhiều",
+        "B. Xe HTCV là sản phẩm đồng bộ mang thương hiệu chính hãng Hyundai toàn cầu, trong khi xe lắp ráp khác dùng nhiều linh kiện trong nước chất lượng không đảm bảo",
+        "C. Xe HTCV có nội thất đẹp hơn",
+        "D. Xe HTCV không tốn nhiên liệu"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 188,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khách hàng chê \"Xe tải đối thủ chạy tiết kiệm nhiên liệu hơn xe Hyundai\". TVBH nên xử lý theo hướng nào?",
+      "options": [
+        "A. Phân tích đối thủ chỉ tiết kiệm trên đường bằng, nhưng chạy đường đèo núi máy sẽ yếu. Nhấn mạnh vào tính phù hợp nhu cầu, giá trị khấu hao và bán lại của Hyundai",
+        "B. Khuyên khách hàng đi mua xe đối thủ",
+        "C. Cam kết xe Hyundai chạy không tốn 1 giọt dầu",
+        "D. Cãi lại khách hàng là đối thủ tốn dầu hơn"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 189,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khách hàng chê kiểu dáng mặt đầu xe khách Hyundai chưa thay đổi theo form mới như Thaco hay Tracomeco. Bạn nên tư vấn ra sao?",
+      "options": [
+        "A. Ghi nhận và báo nhà máy đổi form ngay ngày mai",
+        "B. Phân tích dòng xe đời hiện tại đang có mức đầu tư rất cạnh tranh và hợp lý để sinh lời, còn form mới chắc chắn chi phí đầu tư sẽ cao hơn",
+        "C. Tặng khách hàng 100 triệu để tự độ lại form",
+        "D. Phớt lờ lời chê của khách"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 190,
+      "section": "scenario_questions",
+      "question": "Tình huống: Trong bước Lái thử (Trải nghiệm), quy tắc an toàn khi đưa xe ra khỏi Showroom là gì?",
+      "options": [
+        "A. Giao chìa khóa cho khách hàng tự lùi xe ra",
+        "B. Yêu cầu bảo vệ lái xe ra",
+        "C. TVBH phải cầm lái trước để đưa xe ra khỏi showroom, sau đó mới chuyển lái cho Khách hàng ở nơi an toàn",
+        "D. Để xe tại chỗ và lái thử tưởng tượng"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 191,
+      "section": "scenario_questions",
+      "question": "Trong quá trình đàm phán, khách hàng liên tục đưa ra các lời \"Chê bai\", \"So sánh\", và \"Hỏi nhiều thông tin\". Theo tư duy 9MOTs, điều này thể hiện trạng thái gì của khách?",
+      "options": [
+        "A. Khách hàng đang ghét sản phẩm",
+        "B. Đó là các Tín hiệu mua hàng (Thuận mua), chứng tỏ khách hàng đang rất quan tâm",
+        "C. Khách hàng đang cố tình phá đám",
+        "D. Tín hiệu khách hàng sắp bỏ đi"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 192,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khách hàng đột nhiên hỏi: \"Nếu tôi đồng ý mua hôm nay thì khi nào tôi nhận được xe?\". Đây là loại tín hiệu gì?",
+      "options": [
+        "A. Tín hiệu hoãn binh",
+        "B. Tín hiệu muốn lái thử thêm",
+        "C. Tín hiệu mua hàng rõ ràng",
+        "D. Tín hiệu từ chối"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 193,
+      "section": "scenario_questions",
+      "question": "Theo bộ quy chuẩn nhận diện, \"Khách hàng Hot\" được định nghĩa là người đáp ứng đủ các tiêu chí nào?",
+      "options": [
+        "A. Mua xe trong vòng 1 năm và có nhu cầu lái thử",
+        "B. Có nhu cầu nhận xe trong 30 ngày, đã có/xác định được năng lực tài chính và là người có quyền ra quyết định mua",
+        "C. Khách hàng có nhiều tiền",
+        "D. Khách hàng quen biết với Giám đốc"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 194,
+      "section": "scenario_questions",
+      "question": "Tình huống: Khi khách hàng lo lắng về giá phụ tùng, TVBH áp dụng kỹ thuật Feel-Felt-Found (Cảm thấy - Đã từng - Nhận ra). Câu nói nào sau đây ứng với chữ \"Felt\" (Đã từng)?",
+      "options": [
+        "A. Em hiểu anh chị đang lo lắng về giá...",
+        "B. Bản thân em và nhiều khách hàng trước đây cũng đã từng nghĩ/lo lắng như anh chị...",
+        "C. Tuy nhiên tất cả đều nhận ra rằng phụ tùng Hyundai rất phổ biến...",
+        "D. Không có phương án nào đúng"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 195,
+      "section": "scenario_questions",
+      "question": "Tình huống: Mặc dù bạn đã cố gắng hết sức nhưng Khách hàng vẫn quyết định chưa mua trong hôm nay và muốn ra về. Hành động ĐÚNG chuẩn mực của TVBH là gì?",
+      "options": [
+        "A. Thể hiện thái độ khó chịu ra mặt",
+        "B. Đóng cửa không cho khách về nếu chưa cọc",
+        "C. Không gây áp lực, cảm ơn KH, xin phép gửi thêm thông tin/bảng giá và xin danh thiếp/số liên lạc để chăm sóc sau",
+        "D. Xé bỏ hồ sơ báo giá của khách"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 196,
+      "section": "scenario_questions",
+      "question": "Nếu khách hàng tìm cách bỏ đi vì chưa thực sự tin tưởng sản phẩm, giải pháp níu kéo khéo léo nhất trước khi khách ra khỏi cửa là gì?",
+      "options": [
+        "A. Đặt vấn đề: \"Nếu em giải quyết được vấn đề, anh/chị có sẵn sàng ký HĐ hôm nay không?\" và mời gặp Trưởng phòng/Giám đốc để hỗ trợ thêm",
+        "B. Để khách hàng đi luôn, không cần hỏi",
+        "C. Mời khách hàng ăn trưa",
+        "D. Giảm giá ngay lập tức 50 triệu"
+      ],
+      "answer": "A"
+    },
+    {
+      "id": 197,
+      "section": "scenario_questions",
+      "question": "Tư duy chiến lược đúng đắn nhất của TVBH khi đối mặt với một lời từ chối khắt khe của khách hàng là gì?",
+      "options": [
+        "A. Cãi lý đến cùng để bảo vệ sản phẩm",
+        "B. Luôn luôn trả lời một câu từ chối bằng một câu hỏi nhằm biến \"No\" thành \"Yes\"",
+        "C. Lập tức thừa nhận sản phẩm của mình kém",
+        "D. Từ chối phục vụ khách hàng đó"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 198,
+      "section": "scenario_questions",
+      "question": "Theo quy trình bán hàng, việc thực hiện cuộc gọi \"Thăm lại\" khách hàng (Follow-up) sau lần gặp mặt đầu tiên nên diễn ra trong khoảng thời gian nào?",
+      "options": [
+        "A. Trong vòng 1 ngày",
+        "B. Trong vòng 3 ngày bằng phương thức liên lạc quen thuộc của KH",
+        "C. Trong vòng 1 tuần",
+        "D. Trong vòng 1 tháng"
+      ],
+      "answer": "B"
+    },
+    {
+      "id": 199,
+      "section": "scenario_questions",
+      "question": "Khi đối mặt với tình huống khách hàng yêu cầu so sánh chi tiết xe Hyundai Solati với Ford Transit, để tăng độ tin cậy, TVBH NÊN làm gì?",
+      "options": [
+        "A. Nói xấu thậm tệ xe Ford Transit",
+        "B. Bịa ra thông số sai lệch để nâng tầm Solati",
+        "C. Sử dụng bảng thông số so sánh minh bạch đã được cung cấp trong tài liệu đào tạo để phân tích rõ ràng",
+        "D. Lảng tránh sang hỏi chuyện cá nhân"
+      ],
+      "answer": "C"
+    },
+    {
+      "id": 200,
+      "section": "scenario_questions",
+      "question": "Tình huống: TVBH chủ động xử lý và đưa ra lời giải thích cho những băn khoăn thông thường của Khách hàng ngay cả khi Khách hàng CÒN CHƯA KỊP NÊU RA. Thuật ngữ này gọi là gì?",
+      "options": [
+        "A. Ép khách hàng mua xe",
+        "B. Sử dụng kỹ thuật \"Trả lời trước\" (Pre-emptive) để không cho lời từ chối có cơ hội xuất hiện",
+        "C. Bán hàng đa cấp",
+        "D. Telesales"
+      ],
+      "answer": "B"
+    }
+  ]
+}
